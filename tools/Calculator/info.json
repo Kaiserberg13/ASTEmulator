@@ -1,0 +1,8 @@
+{
+  "name": "Calculator",
+  "language": "python",
+  "entry": "tool.py",
+  "args": ["math"],
+  "dependencies": ["requests"],
+  "description": "Generates random matrices for math simulation."
+}

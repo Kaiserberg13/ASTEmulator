@@ -1,0 +1,28 @@
+[2025-10-13 18:00:04.219662] → Running Calculator (python)
+[2025-10-13 18:00:04.220163] Creating virtual environment...
+[2025-10-13 18:00:14.395263] Checking requests...
+[2025-10-13 18:00:18.228715] Launching Python tool: tools\Calculator\tool.py
+[2025-10-13 18:45:56.273958] → Running Calculator (python)
+[2025-10-13 18:45:56.274459] Checking requests...
+[2025-10-13 18:45:58.671740] Launching Python tool: tool.py
+[2025-10-13 18:46:37.794862] → Running Calculator (python)
+[2025-10-13 18:46:37.794862] Checking requests...
+[2025-10-13 18:46:38.368001] Launching Python tool: tool.py
+[2025-10-13 18:46:54.404642] → Running Calculator (python)
+[2025-10-13 18:46:54.404642] Checking requests...
+[2025-10-13 18:46:54.972302] Launching Python tool: tool.py
+[2025-10-13 19:01:55.970805] → Running CalculatorCplusplus (cpp)
+[2025-10-13 19:04:40.332045] → Running CalculatorCplusplus (cpp)
+[2025-10-13 19:04:40.332045] [*] Compiling tool.cpp...
+[2025-10-13 19:04:40.335048] [x] Compiler not found! Please install MinGW or add g++ to PATH.
+[2025-10-15 21:47:00.937675] → Running Calculator (python)
+[2025-10-15 21:47:00.952296] [*] Running Python tool: tool.py
+[2025-10-15 21:47:00.976812] [x] Error executing tool.py: Command '['python', 'tools\\Calculator\\tool.py']' returned non-zero exit status 2.
+[2025-10-15 21:47:19.349049] → Running Calculator (python)
+[2025-10-15 21:47:19.349549] [*] Running Python tool: tool.py
+[2025-10-15 21:47:19.371064] [x] Error executing tool.py: Command '['python', 'tools\\Calculator\\tool.py']' returned non-zero exit status 2.
+[2025-10-15 21:48:28.925111] → Running Calculator (python)
+[2025-10-15 21:48:28.925610] [*] Running Python tool: tool.py
+[2025-10-15 21:48:28.950142] [x] Error executing tool.py: Command '['python', 'tools\\Calculator\\tool.py']' returned non-zero exit status 2.
+[2025-10-15 21:50:40.544219] → Running Calculator (python)
+[2025-10-15 21:50:40.544711] [*] Running Python tool: tool.py
